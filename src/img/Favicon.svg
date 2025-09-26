@@ -1,0 +1,6 @@
+<svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="40" cy="40" r="40" fill="#6E5BFB"/>
+<path opacity="0.5" fill-rule="evenodd" clip-rule="evenodd" d="M40 40L50 50L40 60H20L30 50L40 40L50 30L60 40L50 50L40 40Z" fill="white"/>
+<path opacity="0.8" fill-rule="evenodd" clip-rule="evenodd" d="M40 40L50 30L40 20H20L30 30L40 40Z" fill="white"/>
+<path d="M49.9998 29.9959L40.0001 39.9957L49.9998 49.9955L59.9996 39.9957L49.9998 29.9959Z" fill="white"/>
+</svg>
